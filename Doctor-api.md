@@ -10,16 +10,16 @@
 
 
 ## Doctor Entity has field : 
-****id : uuid , unique****
-**name : string , notNull --> uppercase each first letter**
-**email: string , unique , notNull**
-**phoneNumber: string , unique , notNull**
-**password: string  , hashed**
-**regesterd: boolean and _Virsual Column_ --> true if password !== null**
-**dead:boolean**
-**jobTitle: string**
-**university: string**
-**placeOfWork: string**
-**imagepath: string / url**
-**scientificDegreeId : integer , foregin key**
-**specialtyId : integer , foregin key**
+1. **id : uuid , unique**
+2. **name : string , notNull --> uppercase each first letter**
+3. **email: string , unique , notNull**
+4. **phoneNumber: string , unique , notNull**
+3. **password: string  , hashed**
+4. **regesterd: boolean and _Virsual Column_ --> true if password !== null**
+5. **dead:boolean**
+6. **jobTitle: string**
+7. **university: string**
+8. **placeOfWork: string**
+9. **imagepath: string / url**
+10. **scientificDegreeId : integer , foregin key**
+11. **specialtyId : integer , foregin key**

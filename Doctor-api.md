@@ -1,7 +1,7 @@
 ## Doctor EndPoints :
-create doctor 
-update doctor (take id) 
-delete doctor (take id)
-read doctor (take id)
+1. **create doctor **
+2. **update doctor (take id) **
+3. **delete doctor (take id)**
+4. **read doctor (take id)**
 
 ## Doctor Entity has field : 

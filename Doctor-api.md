@@ -10,7 +10,7 @@
 
 
 ## Doctor Entity has field : 
-**id : uuid , unique**
+****id : uuid , unique****
 **name : string , notNull --> uppercase each first letter**
 **email: string , unique , notNull**
 **phoneNumber: string , unique , notNull**
